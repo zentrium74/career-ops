@@ -1,0 +1,132 @@
+# Career-Ops Profile Configuration
+candidate:
+  full_name: Gittaveni Sidhartha
+  email: sidharthay74@gmail.com
+  phone: +1 (717) 461-3574
+  location: Maryland, USA
+  linkedin: linkedin.com/in/sidharthay74
+  github: github.com/zentrium74
+  photo: ''
+target_roles:
+  primary:
+    - AI Engineer
+    - Applied AI Engineer
+    - Data Scientist
+    - Gen AI Engineer
+    - LLM Engineer
+    - RAG Engineer
+    - AI Product Engineer
+    - LLMOps Engineer
+    - Solutions Engineer (AI)
+    - Automation Engineer
+    - Workflow Automation Engineer
+    - Low-Code Engineer
+    - n8n Engineer
+    - AI Automation Engineer
+    - Integration Engineer
+    - AI Workflow Engineer
+    - AI Product Manager
+    - Technical Product Manager
+    - AI Solutions Architect
+
+    - AI Platform Engineer
+  archetypes:
+    - name: RAG / Retrieval Engineer
+      level: Mid
+      fit: primary
+    - name: Agentic AI Engineer
+      level: Mid
+      fit: primary
+    - name: Applied AI — Pharma/Health
+      level: Mid
+      fit: primary
+    - name: Voice AI Engineer
+      level: Mid
+      fit: primary
+    - name: LLMOps / MLOps
+      level: Mid
+      fit: primary
+    - name: AI Automation Builder
+      level: Mid
+      fit: primary
+    - name: AI Product Manager
+      level: Mid
+      fit: primary
+    - name: Technical Product Manager
+      level: Mid
+      fit: primary
+    - name: AI Solutions Architect
+      level: Mid
+      fit: primary
+
+    - name: AI Platform / LLMOps Engineer
+      level: Mid
+      fit: primary
+    - name: Agentic Workflows / Automation
+      level: Mid
+      fit: primary
+    - name: AI Transformation Lead
+      level: Mid
+      fit: primary
+    - name: Low-Code Automation Engineer
+      level: Mid
+      fit: primary
+    - name: Integration Engineer
+      level: Mid
+      fit: primary
+    - name: AI Workflow Engineer
+      level: Mid
+      fit: primary
+narrative:
+  headline: Product-minded AI Engineer bridging the gap between LLMs and business value
+  exit_story: >-
+    I combine 5 years of ML experience with a product mindset to take AI solutions from zero-to-one
+    in a week. I focus on building things people love and automating workflows, avoiding repetitive
+    work with low impact.
+  superpowers:
+    - Bridging the gap between AI technology and business problems with a product mindset
+    - Fast prototyping (taking ideas from scratch to user-tested prototypes in a week)
+    - Multi-layered Agentic RAG & ground-truth evaluation (reduced search time by 90%)
+    - Taking ownership and quickly adapting to new LLMs/technologies
+  proof_points:
+    - name: Agentic RAG Platform (AstraZeneca)
+      hero_metric: Multi-layered agentic RAG delivering 100% grounded answers; reduced search time by 90%
+    - name: OpenAI/Gemini Case Studies
+      hero_metric: Product management case studies demonstrating strong product sense in AI
+compensation:
+  target_range: $180K
+  currency: USD
+  minimum: $95K
+  equity: true
+  location_flexibility: Open to relocate anywhere within the USA; open to remote, hybrid, or onsite in any US city (Atlanta, Texas, NYC, SF, etc.).
+location:
+  country: United States
+  city: Maryland (open to any US location)
+  timezone: EST
+  visa_status: Sponsorship required (H-1B)
+  visa_sponsorship_required: true
+  visa_type: "H-1B"
+  visa_notes: "Currently on F-1 OPT (STEM) valid until November 2027. H-1B cap-exempt possible via university/nonprofit. Open to TN (Canada/Mexico) and E-3 (Australia) if applicable. No EAD-only roles."
+cv:
+  output_format: pdf
+  output_engine: latex
+  template: latex
+
+
+# Additional user-provided capabilities. These are usable for tailoring when supported;
+# do not infer employer, dates, or employment status from this section.
+additional_profile:
+  domains:
+    - medical claims review
+    - HIPAA / PHI / PII
+    - prior authorization
+    - document intelligence
+    - multimodal AI
+    - regulated AI platforms
+    - GPU and inference engineering
+  capabilities:
+    document_intelligence: [OCR, document splitting, DistilBERT page classification, rules-based classification, YOLO layout detection, region cropping, field extraction, human-in-the-loop evidence traceability]
+    healthcare_ai: [RAG with citations, nurse review decision support, Azure Document Intelligence, custom-trained OCR models, VLM accuracy optimization]
+    models_and_inference: [LLaMA, Mistral, Phi-3, BioBERT, BioMedBERT, Bio-Mistral, PyTorch, ONNX Runtime, llama.cpp, 4-bit quantization, CUDA, NVCC, custom kernels]
+    infrastructure: [microservices, RHEL, RPM packaging, systemd, containers, Kubernetes, Azure Container Registry, Azure DevOps CI/CD, on-premises, cloud, government cloud]
+    reliability_security: [Telegraf, InfluxDB, Chronograf, GPU metrics, Uvicorn tuning, CPU/I/O concurrency, database pooling, HTTPS, certificate-based authentication, mTLS]

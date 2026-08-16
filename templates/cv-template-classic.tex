@@ -1,0 +1,84 @@
+%-------------------------
+% Career-Ops CV Template — Classic ATS-Friendly Single Column
+%-------------------------
+\documentclass[letterpaper,9.5pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[parfill]{parskip}
+
+\usepackage[hidelinks]{hyperref}
+
+% Professional blue links: visible, clickable, and still ATS-readable.
+\definecolor{linkblue}{HTML}{1B4F72}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkblue,
+  linkcolor=linkblue,
+  citecolor=linkblue,
+  pdfborder={0 0 0}
+}
+\urlstyle{same}
+\pdfgentounicode=1
+\raggedbottom
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Tight margins for 2-page fit with dense rewrites.
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.3in}
+
+% Navy section labels with a subtle divider. A custom macro avoids fragile
+% title-format hooks and keeps the generated PDF predictable for ATS parsers.
+\newcommand{\resumeSection}[1]{%
+  \vspace{3pt}\noindent{\large\bfseries\color{linkblue}#1}\par
+  \vspace{-3pt}\noindent{\color{linkblue}\rule{\textwidth}{0.45pt}}\vspace{1pt}%
+}
+
+% Left heading, right-aligned dates/location using \hfill.
+\newcommand{\resumeHeader}[2]{%
+  \vspace{1.5pt}\noindent{\bfseries #1}\hfill{\bfseries #2}\par\vspace{0.5pt}%
+}
+\newcommand{\resumeSub}[2]{%
+  \noindent{\itshape #1}\hfill{\itshape #2}\par\vspace{0.5pt}%
+}
+
+% Real itemize lists—not manually spaced pseudo-bullets.
+% Tightened spacing (2026-08-14) to fit 2 pages with detailed rewrites.
+\newenvironment{resumeItems}{%
+  \begin{itemize}[leftmargin=0.15in, label=\textbullet, itemsep=0.25pt, parsep=0pt, topsep=0.15pt, partopsep=0pt]
+}{%
+  \end{itemize}\vspace{0.15pt}
+}
+\newenvironment{projectItems}{%
+  \begin{itemize}[leftmargin=0.15in, label=\textbullet, itemsep=0.25pt, parsep=0pt, topsep=0.15pt, partopsep=0pt]
+}{%
+  \end{itemize}\vspace{0.15pt}
+}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries {{NAME}}}\\[2pt]
+  {\large {{TAGLINE}}}\\[4pt]
+  {\small
+    {{EMAIL_LINK}}\enspace|\enspace
+    {{PHONE_LINK}}\enspace|\enspace
+    {{LINKEDIN_LINK}}\enspace|\enspace
+    {{GITHUB_LINK}}
+  }
+\end{center}
+\vspace{-3pt}
+
+{{SECTIONS}}
+
+\end{document}
